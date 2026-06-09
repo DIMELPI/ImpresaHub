@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impresa Hub - Dall'Idea al Business Core</title>
+    <style>
+        :root {
+            --primary: #1A365D;
+            --accent: #3182CE;
+            --light-bg: #F7FAFC;
+            --text-color: #2D3748;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; color: var(--text-color); line-height: 1.6; background-color: #ffffff; }
+        
+        /* Header & Navigation */
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 1000; }
+        .nav-container { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; }
+        .logo-wrap { width: 220px; }
+        .nav-links a { text-decoration: none; color: var(--text-color); font-weight: 600; margin-left: 25px; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+        .btn-nav { background: var(--primary); color: var(--white) !important; padding: 8px 18px; border-radius: 4px; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #1A365D 0%, #2A4365 100%); color: var(--white); padding: 80px 20px; text-align: center; }
+        .hero-container { max-width: 800px; margin: 0 auto; }
+        .hero h1 { font-size: 2.8rem; font-weight: 800; margin-bottom: 20px; line-height: 1.2; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 35px; }
+        .cta-btn { background: var(--accent); color: var(--white); padding: 15px 32px; font-weight: bold; text-decoration: none; border-radius: 5px; transition: background 0.3s; display: inline-block; }
+        .cta-btn:hover { background: #2B6CB0; }
+
+        /* Sezione Servizi / Fasi */
+        .fasi { padding: 60px 20px; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; color: var(--primary); font-size: 2rem; margin-bottom: 40px; font-weight: 800; }
+        .grid-fasi { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .card-fase { border-left: 4px solid var(--accent); padding: 25px; background: var(--light-bg); border-radius: 0 8px 8px 0; }
+        .card-fase h3 { color: var(--primary); margin-bottom: 15px; font-size: 1.3rem; }
+
+        /* Prezzi & Pacchetti */
+        .pricing-section { background: var(--light-bg); padding: 60px 20px; }
+        .pricing-container { max-width: 1200px; margin: 0 auto; }
+        .grid-pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; margin-bottom: 40px; }
+        .pricing-card { background: var(--white); border: 1px solid #E2E8F0; padding: 30px; border-radius: 8px; position: relative; }
+        .pricing-card.featured { border: 2.5px solid var(--primary); background: #EDF2F7; }
+        .badge { background: #FEFCBF; color: #744210; padding: 4px 10px; font-size: 0.8rem; font-weight: bold; position: absolute; top: -12px; left: 20px; border-radius: 4px; }
+        .price { font-size: 1.8rem; font-weight: bold; color: var(--primary); margin: 15px 0; }
+        
+        /* Footer */
+        footer { background: var(--primary); color: var(--white); padding: 40px 20px; text-align: center; }
+        .footer-info p { margin-bottom: 10px; opacity: 0.8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo-wrap">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="100%">
+                  <g transform="translate(10, 15)">
+                    <rect x="0" y="0" width="120" height="120" rx="28" fill="#1A365D" />
+                    <circle cx="60" cy="60" r="35" fill="#3182CE" />
+                    <circle cx="60" cy="60" r="23" fill="#ffffff" />
+                    <circle cx="60" cy="60" r="12" fill="#63B3ED" />
+                  </g>
+                  <text x="160" y="85" font-family="Arial, sans-serif" font-weight="800" font-size="52px" fill="#1A365D">Impresa<tspan fill="#3182CE" font-weight="400">Hub</tspan></text>
+                </svg>
+            </div>
+            <nav class="nav-links">
+                <a href="#fasi">Servizi</a>
+                <a href="#prezzi">Listino</a>
+                <a href="mailto:consulenti.mag@gmail.com" class="btn-nav">Contatti</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Trasforma la tua visione in un Business di Successo</h1>
+            <p>Un unico partner strategico per gestire pianificazione finanziaria, finanza agevolata, contabilità e digital marketing. Senza frammentazioni, puntando al core del tuo business.</p>
+            <a href="https://wa.me/393284821335" class="cta-btn" target="_blank">Richiedi Consulenza Gratuita</a>
+        </div>
+    </section>
+
+    <section class="fasi" id="fasi">
+        <h2 class="section-title">Il Nostro Metodo Integrato</h2>
+        <div class="grid-fasi">
+            <div class="card-fase">
+                <h3>1. Strategia e Modello</h3>
+                <p>Validazione dell'idea, Business Plan a 3/5 anni, analisi Opex/Capex e ottimizzazione della gamma d'offerta.</p>
+            </div>
+            <div class="card-fase">
+                <h3>2. Capitali e Risorse</h3>
+                <p>Screening completo dei bandi attivi (regionali e nazionali) e gestione completa delle domande a fondo perduto.</p>
+            </div>
+            <div class="card-fase">
+                <h3>3. Struttura Legale</h3>
+                <p>Apertura P.IVA, adempimenti camerali completi, SCIA e pianificazione fiscale strategica preventiva.</p>
+            </div>
+            <div class="card-fase">
+                <h3>4. Identità e Mercato</h3>
+                <p>Sviluppo Brand Identity, siti web professionali indicizzati SEO e campagne marketing di lead generation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-section" id="prezzi">
+        <div class="pricing-container">
+            <h2 class="section-title">Soluzioni e Soluzioni a Pacchetto</h2>
+            <div class="grid-pricing">
+                <div class="pricing-card">
+                    <h3>Strategy & Model</h3>
+                    <div class="price">€ 1.900,00</div>
+                    <p>Fase 1 Completa: Business Plan professionale e ingegnerizzazione dei listini e del modello di profitto.</p>
+                </div>
+                <div class="pricing-card">
+                    <h3>Digital Launch</h3>
+                    <div class="price">€ 1.800,00</div>
+                    <p>Fase 4 Completa: Studio Logo professionale, sito web aziendale e attivazione dei tracciamenti pubblicitari.</p>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="badge">IL PIÙ RICHIESTO</div>
+                    <h3>All-In-One Business Core</h3>
+                    <div class="price">€ 4.600,00</div>
+                    <p>Accesso completo a tutte le 4 Fasi operative. Gestione burocratica, finanza agevolata e posizionamento digitale incluso con risparmio netto di €2.500.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Impresa Hub</strong> - Dall'Idea al Business Core</p>
+            <p>Contatti Diretti: 328 482 1335 | consulenti.mag@gmail.com</p>
+            <p style="font-size: 0.8rem; margin-top: 15px; opacity: 0.6;">© 2026 Impresa Hub. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
